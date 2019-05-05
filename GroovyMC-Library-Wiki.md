@@ -1,4 +1,4 @@
-# **Welcome to the GroovyMC Library!**
+# **Welcome to the GroovyMC Library Wiki!**
 The Apache Groovy Library Mod for Minecraft.
 
 This wiki is a guide to assist anybody interested using the GroovyMC Library in their own mod.
